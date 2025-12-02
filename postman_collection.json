@@ -1,0 +1,122 @@
+{
+  "info": {
+    "name": "Ktor Music Catalog",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Artist",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Artista Test Evaluador\", \"genre\": \"Rock Acad\\u00e9mico\"}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/artistas",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "artistas"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create Album",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"Album de Prueba\", \"releaseYear\": 2024, \"artistId\": \"{{artistId}}\"}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/albumes",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "albumes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create Track",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"Track Final de Calificaci\\u00f3n\", \"duration\": 240, \"albumId\": \"{{albumId}}\"}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/tracks",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "tracks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Artist with Albums",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/artistas/{{artistId}}",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "artistas",
+            "{{artistId}}"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8080"
+    },
+    {
+      "key": "artistId",
+      "value": ""
+    },
+    {
+      "key": "albumId",
+      "value": ""
+    }
+  ]
+}
